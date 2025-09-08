@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual bKash দান - সুন্দর সহযোগী</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #e4efe9 100%);
+            color: #333;
+            line-height: 1.6;
+            padding: 15px;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        
+        header {
+            background: linear-gradient(to right, #2E7D32, #4CAF50);
+            color: white;
+            padding: 25px 0;
+            text-align: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 15px;
+        }
+        
+        .logo i {
+            font-size: 42px;
+            margin-right: 15px;
+        }
+        
+        .logo h1 {
+            font-size: 32px;
+            font-weight: 700;
+        }
+        
+        h2 {
+            text-align: center;
+            color: #2E7D32;
+            margin: 25px 0;
+            font-size: 28px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        h2:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 3px;
+            background: #4CAF50;
+        }
+        
+        .content {
+            padding: 20px;
+        }
+        
+        .instructions {
+            background: #e8f5e9;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            border-left: 5px solid #4CAF50;
+        }
+        
+        .instructions h3 {
+            color: #2E7D32;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .instructions h3 i {
+            margin-right: 10px;
+        }
+        
+        .instructions ol {
+            margin-left: 20px;
+        }
+        
+        .instructions li {
+            margin-bottom: 10px;
+        }
+        
+        .form-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+        
+        .donation-form {
+            flex: 1;
+            min-width: 300px;
+            background: #f9f9f9;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #2E7D32;
+        }
+        
+        input, select, textarea {
+            width: 100%;
+            padding: 14px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: border-color 0.3s;
+        }
+        
+        input:focus, select:focus, textarea:focus {
+            border-color: #4CAF50;
+            outline: none;
+        }
+        
+        .amount-options {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        
+        .amount-option {
+            background: #f1f8e9;
+            border: 2px solid #c5e1a5;
+            border-radius: 8px;
+            padding: 12px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .amount-option:hover {
+            background: #dcedc8;
+        }
+        
+        .amount-option.selected {
+            background: #4CAF50;
+            color: white;
+            border-color: #2E7D32;
+        }
+        
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 16px;
+            background: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.3s;
+            margin-top: 20px;
+        }
+        
+        .btn:hover {
+            background: #2E7D32;
+        }
+        
+        .btn-secondary {
+            background: #9e9e9e;
+        }
+        
+        .btn-secondary:hover {
+            background: #757575;
+        }
+        
+        .info-sidebar {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .info-card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            border: 1px solid #e0e0e0;
+        }
+        
+        .info-card h3 {
+            color: #2E7D32;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            border-bottom: 2px solid #e8f5e9;
+            padding-bottom: 10px;
+        }
+        
+        .info-card h3 i {
+            margin-right: 10px;
+        }
+        
+        .info-card p {
+            margin-bottom: 10px;
+        }
+        
+        .bkash-info {
+            background: #e3f2fd;
+            border-left: 5px solid #2196f3;
+        }
+        
+        .bkash-info h3 {
+            color: #2196f3;
+        }
+        
+        .status-indicator {
+            display: flex;
+            justify-content: center;
+            margin: 20px 0;
+        }
+        
+        .status-step {
+            text-align: center;
+            position: relative;
+            padding: 0 20px;
+        }
+        
+        .status-step:not(:last-child):after {
+            content: '';
+            position: absolute;
+            top: 30px;
+            right: -10px;
+            width: 20px;
+            height: 2px;
+            background: #c8e6c9;
+        }
+        
+        .step-icon {
+            width: 60px;
+            height: 60px;
+            background: #c8e6c9;
+            color: #2E7D32;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 10px;
+            font-size: 24px;
+        }
+        
+        .status-step.active .step-icon {
+            background: #4CAF50;
+            color: white;
+        }
+        
+        .status-step.completed .step-icon {
+            background: #2E7D32;
+            color: white;
+        }
+        
+        .success-message {
+            text-align: center;
+            padding: 30px;
+            background: #e8f5e9;
+            border-radius: 10px;
+            margin-top: 20px;
+            display: none;
+        }
+        
+        .success-message i {
+            font-size: 60px;
+            color: #4CAF50;
+            margin-bottom: 20px;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 25px;
+            background: #f5f5f5;
+            color: #666;
+        }
+        
+        .admin-contact {
+            background: #fff8e1;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 20px;
+            text-align: center;
+            border-left: 5px solid #ffc107;
+        }
+        
+        @media (max-width: 768px) {
+            .form-container {
+                flex-direction: column;
+            }
+            
+            .amount-options {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .status-step {
+                padding: 0 10px;
+            }
+            
+            .step-icon {
+                width: 50px;
+                height: 50px;
+                font-size: 20px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .amount-options {
+                grid-template-columns: 1fr;
+            }
+            
+            .status-step {
+                padding: 0 5px;
+                font-size: 14px;
+            }
+            
+            .step-icon {
+                width: 40px;
+                height: 40px;
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <i class="fas fa-hands-helping"></i>
+                <h1>সুন্দর সহযোগী</h1>
+            </div>
+            <p>গরীব ও অসহায় মানুষের পাশে</p>
+        </header>
+        
+        <div class="content">
+            <h2>Manual bKash দান</h2>
+            
+            <div class="instructions">
+                <h3><i class="fas fa-info-circle"></i> দান করার নির্দেশনা</h3>
+                <ol>
+                    <li>নিচের ফর্মে আপনার তথ্য填写 করুন</li>
+                    <li>bKash এ *247# ডায়াল করে "Send Money" অপশন নির্বাচন করুন</li>
+                    <li>আমাদের bKash নম্বর <strong>০১৯১২৩৪৫৬৭৮</strong> এ টাকা পাঠান</li>
+                    <li>ট্রানজেকশন আইডি (TrxID) নিচের ফর্মে提交 করুন</li>
+                    <li>আমাদের এডমিন কিছুক্ষণের মধ্যে verification করবেন</li>
+                </ol>
+            </div>
+            
+            <div class="status-indicator">
+                <div class="status-step completed">
+                    <div class="step-icon"><i class="fas fa-money-bill-wave"></i></div>
+                    <div>bKash এ টাকা পাঠান</div>
+                </div>
+                <div class="status-step active">
+                    <div class="step-icon"><i class="fas fa-receipt"></i></div>
+                    <div>TrxID জমা দিন</div>
+                </div>
+                <div class="status-step">
+                    <div class="step-icon"><i class="fas fa-check-circle"></i></div>
+                    <div>Verification</div>
+                </div>
+            </div>
+            
+            <div class="form-container">
+                <div class="donation-form">
+                    <form id="donationForm">
+                        <div class="form-group">
+                            <label for="amount">দানের পরিমাণ (টাকায়)</label>
+                            <input type="number" id="amount" placeholder="টাকার পরিমাণ লিখুন" min="10" required>
+                            
+                            <div class="amount-options">
+                                <div class="amount-option" data-amount="100">১০০ টাকা</div>
+                                <div class="amount-option" data-amount="500">৫০০ টাকা</div>
+                                <div class="amount-option" data-amount="1000">১০০০ টাকা</div>
+                                <div class="amount-option" data-amount="2000">২০০০ টাকা</div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="name">আপনার নাম</label>
+                            <input type="text" id="name" placeholder="আপনার পূর্ণ নাম" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">মোবাইল নম্বর</label>
+                            <input type="tel" id="phone" placeholder="01XXXXXXXXX" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="trxid">bKash ট্রানজেকশন আইডি (TrxID)</label>
+                            <input type="text" id="trxid" placeholder="TrxID লিখুন" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">বার্তা (ঐচ্ছিক)</label>
+                            <textarea id="message" placeholder="দানের উদ্দেশ্য বা বিশেষ নির্দেশনা" rows="3"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn">দান তথ্য জমা দিন <i class="fas fa-paper-plane"></i></button>
+                    </form>
+                    
+                    <div class="success-message" id="success-section">
+                        <i class="fas fa-check-circle"></i>
+                        <h3>দান তথ্য সফলভাবে জমা হয়েছে!</h3>
+                        <p>আপনার দানের জন্য আপনাকে ধন্যবাদ। আমাদের এডমিন কিছুক্ষণের মধ্যে আপনার ট্রানজেকশন verify করবেন।</p>
+                        <p>ট্রানজেকশন আইডি: <strong id="submitted-trxid">TX98463215</strong></p>
+                    </div>
+                </div>
+                
+                <div class="info-sidebar">
+                    <div class="info-card bkash-info">
+                        <h3><i class="fas fa-mobile-alt"></i> bKash তথ্য</h3>
+                        <p><strong>bKash নম্বর:</strong> ০১৯১২৩৪৫৬৭৮</p>
+                        <p><strong>হিসাবের নাম:</strong> সুন্দর সহযোগী</p>
+                        <p><strong>টাইপ:</strong> Personal</p>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h3><i class="fas fa-hand-holding-heart"></i> আপনার দানের Impact</h3>
+                        <p><i class="fas fa-check-circle" style="color: #4CAF50;"></i> ৫০০ টাকা দিয়ে একজন শিক্ষার্থীর জন্য বই কেনা সম্ভব</p>
+                        <p><i class="fas fa-check-circle" style="color: #4CAF50;"></i> ১০০০ টাকা দিয়ে একটি পরিবারের জন্য খাদ্য সংগ্রহ</p>
+                        <p><i class="fas fa-check-circle" style="color: #4CAF50;"></i> ৫০০০ টাকা দিয়ে একজন শিক্ষার্থীর এক semester এর ফি</p>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h3><i class="fas fa-shield-alt"></i> নিরাপদ লেনদেন</h3>
+                        <p>আপনার সমস্ত তথ্য এবং লেনদেন সম্পূর্ণ নিরাপদ থাকে। আমরা আপনার ব্যক্তিগত তথ্য কখনোই সংরক্ষণ করি না বা তৃতীয় পক্ষের সাথে শেয়ার করি না।</p>
+                    </div>
+                    
+                    <div class="admin-contact">
+                        <h3><i class="fas fa-headset"></i> সাহায্য প্রয়োজন?</h3>
+                        <p>এডমিনের সাথে直接 যোগাযোগ করুন:</p>
+                        <p><strong>ফোন: ০১৯৮৭৬৫৪৩২১</strong></p>
+                        <p><strong>ইমেইল: admin@sundorsohojogi.org</strong></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>© ২০২৩ সুন্দর সহযোগী। সকল অধিকার সংরক্ষিত।</p>
+            <p>যোগাযোগ: info@sundorsohojogi.org | +৮৮০ ১২৩৪ ৫৬৭৮৯০</p>
+        </footer>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Amount selection
+            const amountOptions = document.querySelectorAll('.amount-option');
+            const amountInput = document.getElementById('amount');
+            
+            amountOptions.forEach(option => {
+                option.addEventListener('click', function() {
+                    amountOptions.forEach(opt => opt.classList.remove('selected'));
+                    this.classList.add('selected');
+                    amountInput.value = this.getAttribute('data-amount');
+                });
+            });
+            
+            amountInput.addEventListener('focus', function() {
+                amountOptions.forEach(opt => opt.classList.remove('selected'));
+            });
+            
+            // Form submission
+            const donationForm = document.getElementById('donationForm');
+            const successSection = document.getElementById('success-section');
+            const submittedTrxId = document.getElementById('submitted-trxid');
+            
+            donationForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                const amount = amountInput.value;
+                const name = document.getElementById('name').value;
+                const phone = document.getElementById('phone').value;
+                const trxid = document.getElementById('trxid').value;
+                
+                if (!amount || amount < 10) {
+                    alert('দয়া করে একটি সঠিক পরিমাণ লিখুন (ন্যূনতম ১০ টাকা)');
+                    return;
+                }
+                
+                if (!name) {
+                    alert('দয়া করে আপনার নাম লিখুন');
+                    return;
+                }
+                
+                if (!phone || phone.length !== 11) {
+                    alert('দয়া করে একটি সঠিক মোবাইল নম্বর লিখুন');
+                    return;
+                }
+                
+                if (!trxid) {
+                    alert('দয়া করে আপনার bKash ট্রানজেকশন আইডি (TrxID) লিখুন');
+                    return;
+                }
+                
+                // Simulate form submission
+                donationForm.style.display = 'none';
+                successSection.style.display = 'block';
+                submittedTrxId.textContent = trxid;
+                
+                // Update status indicator
+                document.querySelectorAll('.status-step')[1].classList.remove('active');
+                document.querySelectorAll('.status-step')[1].classList.add('completed');
+                document.querySelectorAll('.status-step')[2].classList.add('active');
+                
+                // Here you would normally send the data to your server
+                console.log('Donation submitted:', { amount, name, phone, trxid });
+                
+                // Simulate sending data to admin (in a real scenario, this would be a server request)
+                setTimeout(() => {
+                    alert('এডমিনকে Notification পাঠানো হয়েছে! তারা শীঘ্রই আপনার ট্রানজেকশন verify করবেন।');
+                }, 1500);
+            });
+        });
+    </script>
+</body>
+</html>

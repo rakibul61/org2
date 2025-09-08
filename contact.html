@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>যোগাযোগ - সুন্দর সহযোগী</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="images/logo.png" alt="সুন্দর সহযোগী লোগো">
+                <h1>সুন্দর সহযোগী</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">হোম</a></li>
+                    <li><a href="about.html">আমাদের সম্পর্কে</a></li>
+                    <li><a href="projects.html">প্রকল্পসমূহ</a></li>
+                    <li><a href="donations.html">দান ও ব্যয়</a></li>
+                    <li><a href="contact.html" class="active">যোগাযোগ</a></li>
+                </ul>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h2>যোগাযোগ করুন</h2>
+            <p>আমাদের সাথে যে কোনো বিষয়ে যোগাযোগ করতে পারেন</p>
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>আমাদের সাথে যোগাযোগ</h3>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>ঠিকানা</h4>
+                            <p>১২৩ এলাকা, থানা, জেলা, বাংলাদেশ</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>ফোন</h4>
+                            <p>+৮৮০ ১২৩৪ ৫৬৭৮৯০</p>
+                            <p>+৮৮০ ৯৮৭৬ ৫৪৩২১০</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>ইমেইল</h4>
+                            <p>info@sundorsohojogi.org</p>
+                            <p>contact@sundorsohojogi.org</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>অফিস সময়</h4>
+                            <p>শনি-বৃহস্পতি: সকাল ৯টা - সন্ধ্যা ৬টা</p>
+                            <p>শুক্রবার: বন্ধ</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>বার্তা পাঠান</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="আপনার নাম" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="আপনার ইমেইল" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" placeholder="আপনার ফোন নম্বর">
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" placeholder="বিষয়" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="5" placeholder="আপনার বার্তা" required></textarea>
+                        </div>
+                        <button type="submit" class="btn">বার্তা পাঠান</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="map-section">
+        <div class="container">
+            <h3>আমাদের অবস্থান</h3>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3651.862837298279!2d90.4060503154316!3d23.750760984587476!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755b8b33cffc3fb%3A0x4a826f475fd312af!2sDhaka%201205!5e0!3m2!1sen!2sbd!4v1625060000000!5m2!1sen!2sbd" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <!-- Same footer as index.html -->
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Contact form handling
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form values
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value;
+            const subject = document.getElementById('subject').value;
+            const message = document.getElementById('message').value;
+            
+            // Here you would typically send this data to Firebase or your backend
+            console.log("Form submitted:", { name, email, phone, subject, message });
+            
+            // Show success message
+            alert('আপনার বার্তা সফলভাবে পাঠানো হয়েছে। আমরা শীঘ্রই আপনার সাথে যোগাযোগ করব। ধন্যবাদ!');
+            
+            // Reset form
+            this.reset();
+        });
+    </script>
+</body>
+</html>

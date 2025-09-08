@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>প্রকল্পসমূহ - সুন্দর সহযোগী</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="images/logo.png" alt="সুন্দর সহযোগী লোগো">
+                <h1>সুন্দর সহযোগী</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">হোম</a></li>
+                    <li><a href="about.html">আমাদের সম্পর্কে</a></li>
+                    <li><a href="projects.html" class="active">প্রকল্পসমূহ</a></li>
+                    <li><a href="donations.html">দান ও ব্যয়</a></li>
+                    <li><a href="contact.html">যোগাযোগ</a></li>
+                </ul>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h2>আমাদের প্রকল্পসমূহ</h2>
+            <p>আমাদের সম্পাদিত ও চলমান প্রকল্পগুলো দেখুন</p>
+        </div>
+    </section>
+
+    <section class="projects-section">
+        <div class="container">
+            <div class="projects-filter">
+                <button class="filter-btn active" data-filter="all">সব প্রকল্প</button>
+                <button class="filter-btn" data-filter="completed">সম্পাদিত</button>
+                <button class="filter-btn" data-filter="ongoing">চলমান</button>
+                <button class="filter-btn" data-filter="upcoming">আসন্ন</button>
+            </div>
+
+            <div class="projects-grid" id="all-projects">
+                <!-- Projects will be loaded from Firebase -->
+                <div class="project-card" data-category="completed">
+                    <img src="images/project1.jpg" alt="ঈদে কাপড় বিতরণ">
+                    <div class="project-info">
+                        <h3>ঈদে কাপড় বিতরণ ২০২৩</h3>
+                        <p>৫০০ গরীব পরিবারের মধ্যে নতুন কাপড় বিতরণ করা হয়েছে। এই প্রকল্পের মাধ্যমে আমরা ৫০০টি পরিবারকে ঈদের আনন্দে শরিক করতে পেরেছি।</p>
+                        <div class="project-meta">
+                            <span><i class="fas fa-calendar-alt"></i> জুন ২০২৩</span>
+                            <span><i class="fas fa-users"></i> ৫০০ পরিবার</span>
+                        </div>
+                        <div class="project-stats">
+                            <span><i class="fas fa-money-bill-wave"></i> ব্যয়: ২,৫০,০০০ টাকা</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="ongoing">
+                    <img src="images/project2.jpg" alt="শিক্ষাবৃত্তি প্রদান">
+                    <div class="project-info">
+                        <h3>শিক্ষাবৃত্তি প্রদান</h3>
+                        <p>১০০ মেধাবী কিন্তু অসচ্ছল শিক্ষার্থীদের শিক্ষাবৃত্তি প্রদান করা হচ্ছে। এই প্রকল্পটি বর্তমানে চলমান এবং প্রতি মাসে শিক্ষার্থীদের সহায়তা করা হচ্ছে।</p>
+                        <div class="project-meta">
+                            <span><i class="fas fa-calendar-alt"></i> জানুয়ারী ২০২৩ - চলমান</span>
+                            <span><i class="fas fa-users"></i> ১০০ শিক্ষার্থী</span>
+                        </div>
+                        <div class="project-stats">
+                            <span><i class="fas fa-money-bill-wave"></i> ব্যয়: ১,০০,০০০ টাকা/মাস</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="completed">
+                    <img src="images/project3.jpg" alt="বৃক্ষরোপণ কর্মসূচি">
+                    <div class="project-info">
+                        <h3>বৃক্ষরোপণ কর্মসূচি</h3>
+                        <p>৫০০ ফলজ ও বনজ গাছ রোপণ করা হয়েছে এলাকার বিভিন্ন স্থানে। এই প্রকল্পের মাধ্যমে আমরা পরিবেশ রক্ষায় অবদান রাখতে পেরেছি।</p>
+                        <div class="project-meta">
+                            <span><i class="fas fa-calendar-alt"></i> জুলাই ২০২৩</span>
+                            <span><i class="fas fa-users"></i> সম্পূর্ণ এলাকা</span>
+                        </div>
+                        <div class="project-stats">
+                            <span><i class="fas fa-money-bill-wave"></i> ব্যয়: ৫০,০০০ টাকা</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="upcoming">
+                    <img src="images/project4.jpg" alt="শীতবস্ত্র বিতরণ">
+                    <div class="project-info">
+                        <h3>শীতবস্ত্র বিতরণ ২০২৩</h3>
+                        <p>আসন্ন শীতকালে গরীব মানুষের মধ্যে কম্বল ও শীতবস্ত্র বিতরণ করা হবে। এই প্রকল্পের জন্য আমরা প্রস্তুতি নিচ্ছি।</p>
+                        <div class="project-meta">
+                            <span><i class="fas fa-calendar-alt"></i> ডিসেম্বর ২০২৩ (আসন্ন)</span>
+                            <span><i class="fas fa-users"></i> ৩০০ পরিবার</span>
+                        </div>
+                        <div class="project-stats">
+                            <span><i class="fas fa-money-bill-wave"></i> আনুমানিক ব্যয়: ১,৫০,০০০ টাকা</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <!-- Same footer as index.html -->
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Project filter functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    // Remove active class from all buttons
+                    filterBtns.forEach(btn => btn.classList.remove('active'));
+                    // Add active class to clicked button
+                    this.classList.add('active');
+                    
+                    const filter = this.getAttribute('data-filter');
+                    const projects = document.querySelectorAll('.project-card');
+                    
+                    projects.forEach(project => {
+                        if (filter === 'all' || project.getAttribute('data-category') === filter) {
+                            project.style.display = 'block';
+                        } else {
+                            project.style.display = 'none';
+                        }
+                    });
+                });
+            });
+            
+            // Load projects from Firebase
+            loadAllProjects();
+        });
+        
+        function loadAllProjects() {
+            // This would be replaced with actual Firebase code
+            console.log("Loading all projects from Firebase...");
+        }
+    </script>
+</body>
+</html>
